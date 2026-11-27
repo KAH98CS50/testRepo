@@ -1,0 +1,1 @@
+alert("you will redirect to google");
